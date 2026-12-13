@@ -1,14 +1,19 @@
-<div align="center">
+<h1 align="center">React Storefront</h1>
 
-# React Online Shop
+<p align="center">
+  <img alt="React" src="https://img.shields.io/badge/React-086989?style=flat-square">
+  <img alt="React Router" src="https://img.shields.io/badge/React%20Router-343F50?style=flat-square">
+  <img alt="webpack" src="https://img.shields.io/badge/webpack-485767?style=flat-square">
+</p>
 
-![React](https://img.shields.io/badge/React-086989?style=flat-square) ![React Router](https://img.shields.io/badge/React%20Router-343F50?style=flat-square) ![webpack](https://img.shields.io/badge/webpack-485767?style=flat-square)
+<p align="center"><strong>A storefront with 13 sample products, category filters, sortable columns and a cart that updates local stock.</strong></p>
 
-**A storefront with 13 sample products, category filters, sortable columns and a cart that updates local stock.**
-
-[Catalog](src/pages/products.jsx) · [Product detail](src/pages/product.jsx) · [Cart](src/pages/cart.jsx) · [Sample data](src/store/fakeProductsService.js)
-
-</div>
+<p align="center">
+  <a href="https://github.com/BENJAMIN-1-WS/react-storefront/blob/master/src/pages/products.jsx">Catalog</a> ·
+  <a href="https://github.com/BENJAMIN-1-WS/react-storefront/blob/master/src/pages/product.jsx">Product detail</a> ·
+  <a href="https://github.com/BENJAMIN-1-WS/react-storefront/blob/master/src/pages/cart.jsx">Cart</a> ·
+  <a href="https://github.com/BENJAMIN-1-WS/react-storefront/blob/master/src/store/fakeProductsService.js">Sample data</a>
+</p>
 
 ## Try the storefront
 
@@ -19,7 +24,7 @@ npm install
 npm start
 ```
 
-Open [localhost on port 9000](http://localhost:9000/). The [webpack configuration](webpack.config.js) serves the HTML from `dist` and falls back to the app for product URLs. This project uses React 17, React Router 5 and webpack-dev-server 3.
+Open [localhost on port 9000](http://localhost:9000/). The [webpack configuration](https://github.com/BENJAMIN-1-WS/react-storefront/blob/master/webpack.config.js) serves the HTML from `dist` and falls back to the app for product URLs. This project uses React 17, React Router 5 and webpack-dev-server 3.
 
 ## A two-minute walkthrough
 
@@ -32,6 +37,6 @@ Open [localhost on port 9000](http://localhost:9000/). The [webpack configuratio
 
 ## How checkout works
 
-[App.jsx](src/App.jsx) owns the cart and product list. Adding a product records its ID, quantity and price. The [cart page](src/pages/cart.jsx) calculates the total from these entries. Checkout updates the inventory in memory and clears the cart.
+[App.jsx](https://github.com/BENJAMIN-1-WS/react-storefront/blob/master/src/App.jsx) owns the cart and product list. Adding a product records its ID, quantity and price. The [cart page](https://github.com/BENJAMIN-1-WS/react-storefront/blob/master/src/pages/cart.jsx) calculates the total from these entries. Checkout updates the inventory in memory and clears the cart.
 
 This is a front-end demonstration. Checkout does not process payments. Reload the page to return to the sample data.
